@@ -13,7 +13,7 @@ Clone the repository:
 
 Bash
 
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/AASTHA9416/Random-Activity.git
 Navigate to the project directory:
 
 Bash
